@@ -1,0 +1,48 @@
+header {
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+header *{
+    height: 45px;
+}
+input {
+    height: 45px;
+    border-radius: 10px;
+    outline: none;
+    border: 2px solid lightgray;
+    flex: 1;
+    /* width: calc(100vw - 400px); */
+}
+input:focus {
+    border: 2px solid rgb(9, 83, 112);
+}
+
+button {
+    border-radius: 10px;
+    width: 70px;
+    font-weight: bold;
+    transition: 0.2s ease-in-out;
+}
+
+button[name="login"] {
+    border: 2px solid rgb(87, 222, 87);
+    background-color: lightgreen;
+}
+
+button[name="cart"] {
+    border: 2px solid rgb(227, 85, 85);
+    background-color: lightcoral;
+}
+
+button:hover {
+    background-color: white;
+    color: rgb(11, 64, 85);
+
+}
+img {
+    height: 70px;
+    width: 70px;
+}
